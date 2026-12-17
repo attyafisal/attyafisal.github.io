@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atiya Faisal | Official Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #07111f;
+    --panel: #101f32;
+    --gold: #d9b56d;
+    --white: #f5f5f5;
+    --muted: #a8b4c5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cairo', Tahoma, sans-serif;
+    background: var(--bg);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAVBAR */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(7,17,31,.94);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #26354a;
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    color: var(--muted);
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-btn {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 9px 20px;
+    border-radius: 7px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 670px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background:
+    radial-gradient(ellipse at 15% 30%, #193958 0%, transparent 48%),
+    radial-gradient(ellipse at 85% 80%, #302817 0%, transparent 35%),
+    var(--bg);
+}
+
+.hero-content {
+    max-width: 850px;
+    padding: 90px 0;
+    animation: fadeUp 1s ease;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    line-height: 1.5;
+    font-weight: 900;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero h2 {
+    font-size: 24px;
+    color: #b8c4d3;
+    margin: 10px 0 20px;
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 650px;
+    line-height: 2.2;
+    font-size: 16px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 13px 28px;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.primary {
+    background: var(--gold);
+    color: #101725;
+}
+
+.secondary {
+    border: 1px solid #65748a;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #0005;
+}
+
+/* DECORATION */
+
+.hero-decoration {
+    position: absolute;
+    left: 7%;
+    top: 25%;
+    width: 220px;
+    height: 220px;
+    border: 1px solid #d9b56d40;
+    border-radius: 50%;
+    box-shadow: 0 0 90px #d9b56d18;
+}
+
+.hero-decoration:before {
+    content: "A";
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #d9b56d;
+    font-size: 130px;
+    font-weight: 900;
+    opacity: .7;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 100px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading small {
+    color: var(--gold);
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-top: 12px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    margin-top: 10px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about-box {
+    background: linear-gradient(145deg,#142b44,#0c1929);
+    padding: 40px;
+    border-radius: 18px;
+    border: 1px solid #34445b;
+}
+
+.about-box h3 {
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.about-box p {
+    color: var(--muted);
+    line-height: 2.3;
+}
+
+.info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.info-item {
+    background: #12243a;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #263a52;
+}
+
+.info-item strong {
+    display: block;
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+/* SKILLS */
+
+.skills {
+    background: #0b1929;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.card {
+    background: var(--panel);
+    border: 1px solid #263a52;
+    padding: 32px 20px;
+    border-radius: 15px;
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    background: #172d45;
+}
+
+.card .icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.project {
+    padding: 30px;
+    background: linear-gradient(145deg,#172b40,#0d1a2b);
+    border-radius: 14px;
+    border: 1px solid #304158;
+    transition: .3s;
+}
+
+.project:hover {
+    border-color: var(--gold);
+    transform: translateY(-6px);
+}
+
+.project span {
+    color: var(--gold);
+    font-size: 13px;
+}
+
+.project h3 {
+    margin: 15px 0;
+}
+
+.project p {
+    color: var(--muted);
+    line-height: 2;
+    font-size: 14px;
+}
+
+/* QUOTE */
+
+.quote {
+    background: linear-gradient(120deg,#142d46,#1d2b3d);
+    text-align: center;
+    border-top: 1px solid #d9b56d40;
+    border-bottom: 1px solid #d9b56d40;
+}
+
+.quote h2 {
+    color: var(--gold);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.quote p {
+    color: #c6d0dd;
+    font-size: 17px;
+}
+
+/* CONTACT */
+
+.contact-box {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    background: #11243a;
+    padding: 50px 25px;
+    border: 1px solid #394b61;
+    border-radius: 18px;
+}
+
+.contact-box h2 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+/* WHATSAPP */
+
+.whatsapp-btn {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 7px;
+    font-weight: 700;
+    margin: 10px;
+    transition: .3s;
+}
+
+.whatsapp-btn:hover {
+    background: #1ebe5d;
+    transform: translateY(-4px);
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 85px;
+    left: 25px;
+    width: 58px;
+    height: 58px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    z-index: 999;
+    box-shadow: 0 5px 20px #0005;
+    transition: .3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background: #1ebe5d;
+}
+
+/* FOOTER */
+
+footer {
+    background: #040b14;
+    padding: 30px 0;
+    border-top: 1px solid #25354a;
+    text-align: center;
+}
+
+footer strong {
+    color: var(--gold);
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* TOP BUTTON */
+
+.top {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    background: var(--gold);
+    color: #07111f;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+    z-index: 90;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:900px) {
+    .hero-decoration {
+        display: none;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width:600px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .about-grid,
+    .info,
+    .cards,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 0;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <div class="logo">ATIYA.</div>
+
+        <nav class="nav-links">
+            <a href="#home">الرئيسية</a>
+            <a href="#about">من أنا</a>
+            <a href="#skills">المهارات</a>
+            <a href="#projects">المشاريع</a>
+            <a href="#contact">تواصل</a>
+        </nav>
+
+        <a href="#contact" class="nav-btn">تواصل معي</a>
+    </div>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                WELCOME TO MY OFFICIAL WEBSITE
+            </div>
+
+            <h1>
+                أول صفحة رسمية<br>
+                للباشمهندس <span>عطية</span>
+            </h1>
+
+            <h2>ATIYA FAISAL | ENGINEERING & TECHNOLOGY</h2>
+
+            <p>
+                أهلاً بكم في عالمي الرقمي.
+                مساحة تجمع بين الطموح والهندسة والتكنولوجيا
+                والشغف المستمر بالتعلم والابتكار.
+            </p>
+
+            <div class="buttons">
+                <a href="#about" class="btn primary">اكتشف المزيد</a>
+                <a href="#projects" class="btn secondary">استكشف مشاريعي</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-decoration"></div>
+</div>
+
+<section id="about">
+    <div class="container">
+
+        <div class="section-heading">
+            <small>ABOUT ME</small>
+            <h2>من هو المهندس عطية؟</h2>
+            <p>التعلم اليوم.. والتميز غداً.</p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-box">
+                <h3>مرحباً بكم في عالمي</h3>
+
+                <p>
+                    أنا عطية فيصل، مهتم بالهندسة والتكنولوجيا
+                    والبرمجة والأمن السيبراني.
+                    أسعى دائماً لتطوير مهاراتي واكتساب المعرفة
+                    وتحويل الأفكار إلى تطبيقات ومشاريع عملية.
+                    هذه الصفحة هي هويتي الرقمية وبداية رحلتي.
+                </p>
+            </div>
+
+            <div class="info">
+                <div class="info-item">
+                    <strong>01 / Engineering</strong>
+                    <span>التفكير الهندسي</span>
+                </div>
+
+                <div class="info-item">
+                    <strong>02 / Innovation</strong>
+                    <span>الإبداع والابتكار</span>
+                </div>
+
+                <div class="info-item">
+                    <strong>03 / Learning</strong>
+                    <span>التعلم المستمر</span>
+                </div>
+
+                <div class="info-item">
+                    <strong>04 / Technology</strong>
+                    <span>التطور التقني</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="skills" id="skills">
+    <div class="container">
+
+        <div class="section-heading">
+            <small>MY INTERESTS</small>
+            <h2>مجالات الاهتمام</h2>
+            <p>مجالات أسعى إلى التعلم والتطور فيها.</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">⚙️</div>
+                <h3>Engineering</h3>
+                <p>التفكير الهندسي وتحليل المشكلات وبناء الحلول.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">💻</div>
+                <h3>Programming</h3>
+                <p>البرمجة وتطوير التطبيقات والحلول الرقمية.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🛡️</div>
+                <h3>Cyber Security</h3>
+                <p>أمن المعلومات وحماية الأنظمة والشبكات.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">☁️</div>
+                <h3>Cloud Computing</h3>
+                <p>الحوسبة السحابية واستضافة المواقع والخدمات.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+
+        <div class="section-heading">
+            <small>MY JOURNEY</small>
+            <h2>المشاريع والتطوير</h2>
+            <p>أفكار تتحول إلى تجارب عملية.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project">
+                <span>PROJECT 01</span>
+                <h3>Web Development</h3>
+                <p>تطوير وتصميم صفحات ومواقع ويب حديثة.</p>
+            </div>
+
+            <div class="project">
+                <span>PROJECT 02</span>
+                <h3>Cyber Security</h3>
+                <p>استكشاف تقنيات حماية الأنظمة والشبكات.</p>
+            </div>
+
+            <div class="project">
+                <span>PROJECT 03</span>
+                <h3>Cloud Technology</h3>
+                <p>تجارب استضافة المواقع والخدمات باستخدام Azure.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="quote">
+    <section>
+        <div class="container">
+            <h2>THINK BIG. BUILD BETTER.</h2>
+            <p>كل إنجاز عظيم بدأ بفكرة وقرار وخطوة أولى.</p>
+        </div>
+    </section>
+</div>
+
+<section id="contact">
+    <div class="container">
+
+        <div class="section-heading">
+            <small>GET IN TOUCH</small>
+            <h2>يسعدني تواصلكم</h2>
+        </div>
+
+        <div class="contact-box">
+            <h2>شكراً لزيارتكم</h2>
+
+            <p>
+                هذه ليست مجرد صفحة ويب،
+                بل بداية لهوية رقمية وطموح بلا حدود.
+                يسعدني استقبال رسائلكم واستفساراتكم.
+            </p>
+
+            <a href="https://wa.me/atiya_fisal?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D8%B7%D9%8A%D8%A9%D8%8C%20%D8%AA%D9%88%D8%A7%D8%B5%D9%84%D8%AA%20%D9%85%D8%B9%D9%83%20%D9%85%D9%86%20%D8%AE%D9%84%D8%A7%D9%84%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="whatsapp-btn">
+               تواصل معي عبر واتساب
+            </a>
+
+            <br>
+
+            <a href="#home" class="btn primary">
+               العودة للرئيسية ↑
+            </a>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>
+            © 2026 <strong>ATIYA FAISAL</strong>
+            | جميع الحقوق محفوظة
+        </p>
+        <p>Designed with ambition.</p>
+    </div>
+</footer>
+
+<a href="https://wa.me/atiya_fisal?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D8%B7%D9%8A%D8%A9%D8%8C%20%D8%AA%D9%88%D8%A7%D8%B5%D9%84%D8%AA%20%D9%85%D8%B9%D9%83%20%D9%85%D9%86%20%D8%AE%D9%84%D8%A7%D9%84%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="whatsapp-float"
+   aria-label="تواصل عبر واتساب">
+   ☎
+</a>
+
+<a href="#home" class="top">↑</a>
+
+</body>
+</html>
